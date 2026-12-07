@@ -10,8 +10,8 @@
         <div class="hero__copy">
           <p class="eyebrow">Independent Technical Prototyping · Soft Robotics · 2025</p>
           <h1>Pneumatic Soft Actuator Prototyping</h1>
-          <p class="lede">A collection of three silicone pneumatic actuator architectures, developed to examine how cavity geometry and structural constraint translate air pressure into distinct movement profiles.</p>
-          <div class="chips"><span>3 actuator architectures</span><span>Silicone casting</span><span>Electro-pneumatic control</span></div>
+          <p class="lede">A collection of four silicone pneumatic actuator architectures, developed to examine how cavity geometry and structural constraint translate air pressure into distinct movement profiles.</p>
+          <div class="chips"><span>4 actuator architectures</span><span>Silicone casting</span><span>Electro-pneumatic control</span></div>
         </div>
 
       </section>
@@ -20,7 +20,7 @@
         <div class="structure-map__viewport">
           <img :src="asset('three-actuator-structures.jpg')" alt="Comparative technical drawing of three pneumatic soft actuator structures from resting state through inflation to full bending" />
         </div>
-        <figcaption>Three fabricated architectures compared by cavity geometry, strain-limiting layer, dimensions, and observed bending state. Scroll horizontally on smaller screens to inspect the drawing.</figcaption>
+        <figcaption>The first three fabricated architectures compared by cavity geometry, strain-limiting layer, dimensions, and observed bending state. Scroll horizontally on smaller screens to inspect the drawing.</figcaption>
       </figure>
 
       <section class="principle">
@@ -74,6 +74,17 @@
         </div>
       </section>
 
+      <section class="actuator actuator--light">
+        <div class="shell">
+          <header class="actuator__header"><div><p class="kicker">Architecture 04</p><h2>Radial Three-Arm Actuator</h2></div><p>Three soft arms extend from a shared center and curl as the structure inflates.</p></header>
+          <div class="radial-demos">
+            <figure class="demo"><video controls muted playsinline preload="none" :poster="asset('radial-three-arm-1-poster.jpg')"><source :src="media('radial-three-arm-1.mp4')" type="video/mp4" /></video><figcaption>Top-down actuation · full sequence</figcaption></figure>
+            <figure class="demo"><video controls muted playsinline preload="none" :poster="asset('radial-three-arm-2-poster.jpg')"><source :src="media('radial-three-arm-2.mp4')" type="video/mp4" /></video><figcaption>Top-down actuation · detail</figcaption></figure>
+            <figure class="demo"><video controls muted playsinline preload="none" :poster="asset('radial-three-arm-3-poster.jpg')"><source :src="media('radial-three-arm-3.mp4')" type="video/mp4" /></video><figcaption>Handheld actuation · side view</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
       <section class="control">
         <div class="shell control__inner">
           <div><p class="kicker">Technical integration</p><h2>One control chain, interchangeable actuator outputs</h2><p class="prose">The physical tests were driven through an Arduino-based electro-pneumatic system. A touch input triggered programmed control logic, which switched the valve and air pumps to inflate the connected silicone actuator.</p></div>
@@ -81,7 +92,7 @@
         </div>
       </section>
 
-      <section class="disclosure"><div class="shell disclosure__inner"><strong>Current evidence</strong><p>The page documents three fabricated actuator architectures, their observed motion, and the implemented control chain. The comparison is currently qualitative; curvature, response time, and pneumatic pressure will only be added if recoverable original measurements can be verified.</p></div></section>
+      <section class="disclosure"><div class="shell disclosure__inner"><strong>Current evidence</strong><p>The page documents four fabricated actuator architectures, their observed motion, and the implemented control chain. The comparison is currently qualitative; curvature, response time, and pneumatic pressure will only be added if recoverable original measurements can be verified.</p></div></section>
     </article>
 
     <footer class="footer shell"><p>Interested in this work?</p><a href="mailto:Zhangbihan621@outlook.com">Zhangbihan621@outlook.com</a><a class="back-link" :href="homeUrl">Return to Bihan Zhang’s academic website</a></footer>
@@ -99,4 +110,6 @@ const media = (filename) => `${import.meta.env.BASE_URL}media/research/soft-actu
 @media(max-width:900px){.shell,.topbar,.actuator--light>.shell{width:min(100% - 2rem,1120px)}.topbar{min-height:68px}.hero,.principle__inner,.control__inner{grid-template-columns:1fr}.hero{padding:5rem 0 4rem}.hero-diagram{height:125px}.principle,.actuator,.control{padding:4rem 0}.actuator__header,.actuator__body{grid-template-columns:1fr}.actuator__body--reverse .demo{order:0}.mechanism{grid-template-columns:1fr}.pressure-arrow{transform:rotate(90deg)}.state{grid-template-columns:4.5rem 1fr}.system-flow{grid-template-columns:1fr}.system-flow article{min-height:auto}.system-flow i{transform:rotate(90deg);text-align:center}.disclosure__inner,.footer{grid-template-columns:1fr}.footer .back-link{grid-column:auto}}
 .hero{padding-bottom:3.5rem;display:block}.hero__copy{max-width:850px}.structure-map{width:min(1600px,calc(100% - 3rem));margin:0 auto 5rem}.structure-map__viewport{overflow-x:auto;border:1px solid rgba(255,255,255,.1);border-radius:1rem;background:#050505}.structure-map img{width:100%;min-width:960px;display:block}.structure-map figcaption{padding:.85rem .25rem 0;color:#8f8994;font-size:.75rem;line-height:1.6}
 @media(max-width:900px){.structure-map{width:calc(100% - 2rem);margin-bottom:3.5rem}.structure-map img{min-width:860px}}
+.radial-demos{margin-top:3rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.radial-demos .demo video{aspect-ratio:9/16;max-height:none;object-fit:cover}
+@media(max-width:700px){.radial-demos{grid-template-columns:1fr;max-width:420px;margin-inline:auto}}
 </style>
