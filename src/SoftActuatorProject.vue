@@ -10,8 +10,8 @@
         <div class="hero__copy">
           <p class="eyebrow">Independent Technical Prototyping · Soft Robotics · 2025</p>
           <h1>Pneumatic Soft Actuator Prototyping</h1>
-          <p class="lede">A collection of four silicone pneumatic actuator architectures, developed to examine how cavity geometry and structural constraint translate air pressure into distinct movement profiles.</p>
-          <div class="chips"><span>4 actuator architectures</span><span>Silicone casting</span><span>Electro-pneumatic control</span></div>
+          <p class="lede">A collection of five silicone pneumatic actuator structures, developed to examine how cavity geometry and structural constraint translate air pressure into distinct movement profiles.</p>
+          <div class="chips"><span>5 actuator structures</span><span>Silicone casting</span><span>Electro-pneumatic control</span></div>
         </div>
 
       </section>
@@ -85,6 +85,15 @@
         </div>
       </section>
 
+      <section class="actuator shell">
+        <header class="actuator__header"><div><p class="kicker">Structure 05</p><h2>Angle Variations</h2></div><p>Three physical demonstrations compare the 30°, 15°, and 0° variants.</p></header>
+        <div class="radial-demos angle-demos">
+          <figure><video controls muted playsinline preload="none" :poster="asset('angle-30deg-poster.jpg')"><source :src="media('angle-30deg.mp4')" type="video/mp4" /></video><figcaption>30°</figcaption></figure>
+          <figure><video controls muted playsinline preload="none" :poster="asset('angle-15deg-poster.jpg')"><source :src="media('angle-15deg.mp4')" type="video/mp4" /></video><figcaption>15°</figcaption></figure>
+          <figure><video controls muted playsinline preload="none" :poster="asset('angle-0deg-poster.jpg')"><source :src="media('angle-0deg.mp4')" type="video/mp4" /></video><figcaption>0°</figcaption></figure>
+        </div>
+      </section>
+
       <section class="control">
         <div class="shell control__inner">
           <div><p class="kicker">Technical integration</p><h2>One control chain, interchangeable actuator outputs</h2><p class="prose">The physical tests were driven through an Arduino-based electro-pneumatic system. A touch input triggered programmed control logic, which switched the valve and air pumps to inflate the connected silicone actuator.</p></div>
@@ -92,7 +101,7 @@
         </div>
       </section>
 
-      <section class="disclosure"><div class="shell disclosure__inner"><strong>Current evidence</strong><p>The page documents four fabricated actuator architectures, their observed motion, and the implemented control chain. The comparison is currently qualitative; curvature, response time, and pneumatic pressure will only be added if recoverable original measurements can be verified.</p></div></section>
+      <section class="disclosure"><div class="shell disclosure__inner"><strong>Current evidence</strong><p>The page documents five fabricated actuator structures, their observed motion, and the implemented control chain. The comparison is currently qualitative; curvature, response time, and pneumatic pressure will only be added if recoverable original measurements can be verified.</p></div></section>
     </article>
 
     <footer class="footer shell"><p>Interested in this work?</p><a href="mailto:Zhangbihan621@outlook.com">Zhangbihan621@outlook.com</a><a class="back-link" :href="homeUrl">Return to Bihan Zhang’s academic website</a></footer>
@@ -111,5 +120,6 @@ const media = (filename) => `${import.meta.env.BASE_URL}media/research/soft-actu
 .hero{padding-bottom:3.5rem;display:block}.hero__copy{max-width:850px}.structure-map{width:min(1600px,calc(100% - 3rem));margin:0 auto 5rem}.structure-map__viewport{overflow-x:auto;border:1px solid rgba(255,255,255,.1);border-radius:1rem;background:#050505}.structure-map img{width:100%;min-width:960px;display:block}.structure-map figcaption{padding:.85rem .25rem 0;color:#8f8994;font-size:.75rem;line-height:1.6}
 @media(max-width:900px){.structure-map{width:calc(100% - 2rem);margin-bottom:3.5rem}.structure-map img{min-width:860px}}
 .radial-demos{margin-top:3rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.radial-demos video{width:100%;aspect-ratio:9/16;display:block;object-fit:cover}
+.angle-demos figure{margin:0}.angle-demos figcaption{padding:.8rem 0 0;color:#c6becb;text-align:center;font-weight:600}
 @media(max-width:700px){.radial-demos{grid-template-columns:1fr;max-width:420px;margin-inline:auto}}
 </style>

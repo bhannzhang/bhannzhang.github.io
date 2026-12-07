@@ -304,7 +304,7 @@ export const siteContent = {
         category: "Current Independent Study · Soft Robotics",
         status: "Ongoing",
         title: "Pneumatic Soft Actuator Prototyping",
-        description: "Fabricated and tested four silicone pneumatic actuator architectures to explore how cavity geometry and structural constraints shape bending and curling motion.",
+        description: "Fabricated and tested five silicone pneumatic actuator structures to explore how cavity geometry and structural constraints shape bending and curling motion.",
         tags: ["Soft Robotics", "Pneumatic Control", "Tangible User Interface"],
         image: import.meta.env.BASE_URL + 'images/research/soft-actuator/three-actuator-structures.jpg',
         link: import.meta.env.BASE_URL + 'research/soft-actuator/',
@@ -703,7 +703,7 @@ export const siteContent = {
       },
       {
         title: "Pneumatic Soft Actuator Prototyping",
-        description: "Built and tested four pneumatic actuator architectures to examine how cavity geometry and structural constraint produce distinct bending, curling, and blooming movements.",
+        description: "Built and tested five pneumatic actuator structures to examine how cavity geometry and structural constraint produce distinct bending, curling, and blooming movements.",
         year: "2025",
         link: import.meta.env.BASE_URL + 'research/soft-actuator/',
       },
