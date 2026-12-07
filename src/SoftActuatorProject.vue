@@ -10,8 +10,8 @@
         <div class="hero__copy">
           <p class="eyebrow">Independent Technical Prototyping · Soft Robotics · 2025</p>
           <h1>Pneumatic Soft Actuator Prototyping</h1>
-          <p class="lede">A collection of five silicone pneumatic actuator structures, developed to examine how cavity geometry and structural constraint translate air pressure into distinct movement profiles.</p>
-          <div class="chips"><span>5 actuator structures</span><span>Silicone casting</span><span>Electro-pneumatic control</span></div>
+          <p class="lede">Five silicone pneumatic actuator structures explore how cavity shape and material constraints change the way each one moves.</p>
+          <div class="chips"><span>Soft Robotics</span><span>Pneumatic Control</span><span>Tangible User Interface</span></div>
         </div>
 
       </section>
@@ -20,63 +20,62 @@
         <div class="structure-map__viewport">
           <img :src="asset('three-actuator-structures.jpg')" alt="Comparative technical drawing of three pneumatic soft actuator structures from resting state through inflation to full bending" />
         </div>
-        <figcaption>The first three fabricated architectures compared by cavity geometry, strain-limiting layer, dimensions, and observed bending state. Scroll horizontally on smaller screens to inspect the drawing.</figcaption>
+        <figcaption>The drawing compares the first three structures by cavity geometry, strain-limiting layer, dimensions, and bending state. Scroll sideways to view it on a smaller screen.</figcaption>
       </figure>
 
       <section class="principle">
         <div class="shell principle__inner">
           <div><p class="kicker">Shared actuation principle</p><h2>Asymmetric strain converts inflation into motion</h2></div>
           <div class="principle-copy">
-            <p>Pressurized air expands the compliant cavities. A less-extensible base layer limits elongation along one side, creating a strain difference across the actuator thickness. The resulting imbalance produces bending; changing the cavity topology changes where deformation accumulates and therefore changes the movement profile.</p>
-            <div class="principle-key"><span><i class="key key--air"></i>Pressurized cavity</span><span><i class="key key--body"></i>Silicone body</span><span><i class="key key--constraint"></i>Constrained layer</span></div>
+            <p>Air entering the cavities stretches the silicone. Because the two sides do not stretch equally, the actuator bends. The shape and placement of the cavities determine where that bend develops.</p>
           </div>
         </div>
       </section>
 
       <section class="actuator shell">
-        <header class="actuator__header"><div><p class="kicker">Architecture 01</p><h2>Segmented Bellows</h2></div><p>Discrete chambers concentrate expansion into repeated bending units.</p></header>
+        <header class="actuator__header"><div><p class="kicker">Architecture 01</p><h2>Segmented Bellows</h2></div><p>Separate chambers create a pronounced bend along the actuator.</p></header>
         <div class="actuator__body">
-          <figure class="demo"><video autoplay muted loop playsinline controls preload="metadata" :poster="asset('segmented-bellows-poster.jpg')"><source :src="media('segmented-bellows.m4v')" type="video/mp4" /></video><figcaption>Physical actuation demo · real fabricated prototype</figcaption></figure>
+          <figure class="demo"><video autoplay muted loop playsinline controls preload="metadata" :poster="asset('segmented-bellows-poster.jpg')"><source :src="media('segmented-bellows.m4v')" type="video/mp4" /></video><figcaption>Fabricated prototype during inflation</figcaption></figure>
           <div class="analysis-list">
-            <article><span>Cavity layout</span><p>A row of separated bellows forms discrete expansion zones along the upper surface.</p></article>
-            <article><span>Constraint</span><p>The continuous lower layer resists extension while the chamber side expands.</p></article>
-            <article><span>Movement</span><p>Local rotation accumulates chamber by chamber, producing a pronounced C-shaped bend.</p></article>
-            <article><span>Engineering implication</span><p>The modular chamber sequence makes the deformation visually legible, but introduces more seams and potential leakage interfaces.</p></article>
+            <article><span>Cavity layout</span><p>A row of separate bellows divides the upper surface into repeated air chambers.</p></article>
+            <article><span>Constraint</span><p>The continuous lower layer stretches less than the chamber side.</p></article>
+            <article><span>Movement</span><p>Each chamber adds to the bend, bringing the actuator into a C shape.</p></article>
+            <article><span>Engineering implication</span><p>The repeated chambers make the bending pattern easy to see.</p></article>
           </div>
         </div>
       </section>
 
       <section class="actuator actuator--light">
         <div class="shell">
-          <header class="actuator__header"><div><p class="kicker">Architecture 02</p><h2>Continuous Tentacle</h2></div><p>A continuous tapered body distributes deformation into a progressive curl.</p></header>
+          <header class="actuator__header"><div><p class="kicker">Architecture 02</p><h2>Continuous Tentacle</h2></div><p>The tapered body curls as it inflates.</p></header>
           <div class="actuator__body actuator__body--reverse">
-            <figure class="demo"><video autoplay muted loop playsinline controls preload="metadata" :poster="asset('continuous-tentacle-poster.jpg')"><source :src="media('continuous-tentacle.m4v')" type="video/mp4" /></video><figcaption>Physical actuation demo · real fabricated prototype</figcaption></figure>
+            <figure class="demo"><video autoplay muted loop playsinline controls preload="metadata" :poster="asset('continuous-tentacle-poster.jpg')"><source :src="media('continuous-tentacle.m4v')" type="video/mp4" /></video><figcaption>Fabricated prototype during inflation</figcaption></figure>
             <div class="analysis-list">
-              <article><span>Cavity layout</span><p>A continuous tapered geometry carries pneumatic expansion from the inlet toward the narrower distal end.</p></article>
-              <article><span>Constraint</span><p>The lower surface limits axial extension and redirects expansion into curvature.</p></article>
-              <article><span>Movement</span><p>Curvature develops progressively along the body, allowing the tip to roll inward into a compact spiral.</p></article>
-              <article><span>Engineering implication</span><p>The smooth outer profile produces a more organic motion and fewer exposed transitions than the segmented bellows structure.</p></article>
+              <article><span>Cavity layout</span><p>The tapered cavity carries air from the inlet toward the narrower tip.</p></article>
+              <article><span>Constraint</span><p>The lower surface stretches less, directing the movement into a curl.</p></article>
+              <article><span>Movement</span><p>The curl develops along the body until the tip rolls inward.</p></article>
+              <article><span>Engineering implication</span><p>Its smooth outer surface has fewer exposed transitions than the segmented bellows design.</p></article>
             </div>
           </div>
         </div>
       </section>
 
       <section class="actuator shell">
-        <header class="actuator__header"><div><p class="kicker">Architecture 03</p><h2>Central Expansion / Blooming</h2></div><p>Localized enlarged cavities create alternating bulges and compound deformation.</p></header>
+        <header class="actuator__header"><div><p class="kicker">Architecture 03</p><h2>Central Expansion / Blooming</h2></div><p>Round air cavities are formed between two cast silicone layers using Vaseline as a release mask.</p></header>
         <div class="actuator__body">
-          <figure class="demo"><video autoplay muted loop playsinline controls preload="metadata" :poster="asset('central-expansion-poster.jpg')"><source :src="media('central-expansion.m4v')" type="video/mp4" /></video><figcaption>Physical actuation demo · real fabricated prototype</figcaption></figure>
+          <figure class="demo"><video autoplay muted loop playsinline controls preload="metadata" :poster="asset('central-expansion-poster.jpg')"><source :src="media('central-expansion.m4v')" type="video/mp4" /></video><figcaption>Fabricated prototype during inflation</figcaption></figure>
           <div class="analysis-list">
-            <article><span>Cavity layout</span><p>Enlarged chambers are concentrated along the actuator centerline rather than repeated as uniform bellows.</p></article>
-            <article><span>Constraint</span><p>The thin connecting body and restrained base direct expansion into localized lobes.</p></article>
-            <article><span>Movement</span><p>The chambers swell into a blooming profile while the carrier bends, producing a compound rather than uniform curve.</p></article>
-            <article><span>Engineering implication</span><p>Localized volume change creates a distinctive expressive motion, but also concentrates stress around chamber transitions.</p></article>
+            <article><span>Cavity layout</span><p>Circular unbonded areas between the two silicone layers form the air cavities.</p></article>
+            <article><span>Fabrication</span><p>I cast a silicone base, applied Vaseline in circular areas, and poured a second silicone layer over it. The layers bonded around those areas, leaving cavities without an adhesive joint.</p></article>
+            <article><span>Movement</span><p>When inflated, the circular pockets rise into rounded bulges as the actuator bends.</p></article>
+            <article><span>Engineering implication</span><p>The Vaseline mask defines where the layers bond and where the air cavities remain open.</p></article>
           </div>
         </div>
       </section>
 
       <section class="actuator actuator--light">
         <div class="shell">
-          <header class="actuator__header"><div><p class="kicker">Architecture 04</p><h2>Radial Three-Arm Actuator</h2></div><p>Three soft arms extend from a shared center and curl as the structure inflates.</p></header>
+          <header class="actuator__header"><div><p class="kicker">Architecture 04</p><h2>Radial Three-Arm Actuator</h2></div><p>Three soft arms meet at a central hub and curl when inflated.</p></header>
           <div class="radial-demos">
             <video aria-label="Top-down actuation, full sequence" controls muted playsinline preload="none" :poster="asset('radial-three-arm-1-poster.jpg')"><source :src="media('radial-three-arm-1.mp4')" type="video/mp4" /></video>
             <video aria-label="Top-down actuation, detail" controls muted playsinline preload="none" :poster="asset('radial-three-arm-2-poster.jpg')"><source :src="media('radial-three-arm-2.mp4')" type="video/mp4" /></video>
@@ -86,7 +85,7 @@
       </section>
 
       <section class="actuator shell">
-        <header class="actuator__header"><div><p class="kicker">Structure 05</p><h2>Angle Variations</h2></div><p>Three physical demonstrations compare the 30°, 15°, and 0° variants.</p></header>
+        <header class="actuator__header"><div><p class="kicker">Structure 05</p><h2>Angle Variations</h2></div><p>These videos show the 30°, 15°, and 0° variants in motion.</p></header>
         <div class="radial-demos angle-demos">
           <figure><video controls muted playsinline preload="none" :poster="asset('angle-30deg-poster.jpg')"><source :src="media('angle-30deg.mp4')" type="video/mp4" /></video><figcaption>30°</figcaption></figure>
           <figure><video controls muted playsinline preload="none" :poster="asset('angle-15deg-poster.jpg')"><source :src="media('angle-15deg.mp4')" type="video/mp4" /></video><figcaption>15°</figcaption></figure>
@@ -96,12 +95,11 @@
 
       <section class="control">
         <div class="shell control__inner">
-          <div><p class="kicker">Technical integration</p><h2>One control chain, interchangeable actuator outputs</h2><p class="prose">The physical tests were driven through an Arduino-based electro-pneumatic system. A touch input triggered programmed control logic, which switched the valve and air pumps to inflate the connected silicone actuator.</p></div>
+          <div><p class="kicker">Technical integration</p><h2>One control setup for different actuators</h2><p class="prose">In the electronically controlled tests, a touch sensor sent a signal to an Arduino UNO. The program then switched the valve and air pumps to inflate the connected silicone actuator.</p></div>
           <div class="system-flow"><article><span>01</span><strong>Touch sensor</strong></article><i>→</i><article><span>02</span><strong>Arduino UNO</strong></article><i>→</i><article><span>03</span><strong>Valve + pumps</strong></article><i>→</i><article><span>04</span><strong>Silicone actuator</strong></article></div>
         </div>
       </section>
 
-      <section class="disclosure"><div class="shell disclosure__inner"><strong>Current evidence</strong><p>The page documents five fabricated actuator structures, their observed motion, and the implemented control chain. The comparison is currently qualitative; curvature, response time, and pneumatic pressure will only be added if recoverable original measurements can be verified.</p></div></section>
     </article>
 
     <footer class="footer shell"><p>Interested in this work?</p><a href="mailto:Zhangbihan621@outlook.com">Zhangbihan621@outlook.com</a><a class="back-link" :href="homeUrl">Return to Bihan Zhang’s academic website</a></footer>
