@@ -301,6 +301,15 @@ export const siteContent = {
         link: import.meta.env.BASE_URL + 'research/driver-automation/',
       },
       {
+        category: "Independent Technical Prototyping · Soft Robotics",
+        status: "Completed",
+        title: "Pneumatic Soft Actuator Prototyping",
+        description: "Fabricated and tested four silicone pneumatic actuator architectures to explore how cavity geometry and structural constraints shape bending and curling motion.",
+        tags: ["Soft Robotics", "Silicone Casting", "Pneumatic Control", "Physical Prototyping"],
+        image: import.meta.env.BASE_URL + 'images/research/soft-actuator/three-actuator-structures.jpg',
+        link: import.meta.env.BASE_URL + 'research/soft-actuator/',
+      },
+      {
         category: "Simulation Infrastructure & Human Factors",
         status: "Completed",
         title: "Real-World Digital Twin for Virtual Driving Evaluation",
@@ -694,7 +703,7 @@ export const siteContent = {
       },
       {
         title: "Pneumatic Soft Actuator Prototyping",
-        description: "Built and tested three pneumatic actuator architectures to examine how cavity geometry and structural constraint produce distinct bending, curling, and blooming movements.",
+        description: "Built and tested four pneumatic actuator architectures to examine how cavity geometry and structural constraint produce distinct bending, curling, and blooming movements.",
         year: "2025",
         link: import.meta.env.BASE_URL + 'research/soft-actuator/',
       },
