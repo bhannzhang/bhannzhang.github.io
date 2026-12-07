@@ -77,9 +77,9 @@
         <div class="shell">
           <header class="actuator__header"><div><p class="kicker">Architecture 04</p><h2>Radial Three-Arm Actuator</h2></div><p>Three soft arms meet at a central hub and curl when inflated.</p></header>
           <div class="radial-demos">
-            <video aria-label="Top-down actuation, full sequence" controls muted playsinline preload="none" :poster="asset('radial-three-arm-1-poster.jpg')"><source :src="media('radial-three-arm-1.mp4')" type="video/mp4" /></video>
-            <video aria-label="Top-down actuation, detail" controls muted playsinline preload="none" :poster="asset('radial-three-arm-2-poster.jpg')"><source :src="media('radial-three-arm-2.mp4')" type="video/mp4" /></video>
-            <video aria-label="Handheld actuation, side view" controls muted playsinline preload="none" :poster="asset('radial-three-arm-3-poster.jpg')"><source :src="media('radial-three-arm-3.mp4')" type="video/mp4" /></video>
+            <video aria-label="Top-down actuation, full sequence" autoplay muted loop playsinline controls preload="metadata" :poster="asset('radial-three-arm-1-poster.jpg')"><source :src="media('radial-three-arm-1.mp4')" type="video/mp4" /></video>
+            <video aria-label="Top-down actuation, detail" autoplay muted loop playsinline controls preload="metadata" :poster="asset('radial-three-arm-2-poster.jpg')"><source :src="media('radial-three-arm-2.mp4')" type="video/mp4" /></video>
+            <video aria-label="Handheld actuation, side view" autoplay muted loop playsinline controls preload="metadata" :poster="asset('radial-three-arm-3-poster.jpg')"><source :src="media('radial-three-arm-3.mp4')" type="video/mp4" /></video>
           </div>
         </div>
       </section>
@@ -87,9 +87,9 @@
       <section class="actuator shell">
         <header class="actuator__header"><div><p class="kicker">Structure 05</p><h2>Angle Variations</h2></div><p>These videos show the 30°, 15°, and 0° variants in motion.</p></header>
         <div class="radial-demos angle-demos">
-          <figure><video controls muted playsinline preload="none" :poster="asset('angle-30deg-poster.jpg')"><source :src="media('angle-30deg.mp4')" type="video/mp4" /></video><figcaption>30°</figcaption></figure>
-          <figure><video controls muted playsinline preload="none" :poster="asset('angle-15deg-poster.jpg')"><source :src="media('angle-15deg.mp4')" type="video/mp4" /></video><figcaption>15°</figcaption></figure>
-          <figure><video controls muted playsinline preload="none" :poster="asset('angle-0deg-poster.jpg')"><source :src="media('angle-0deg.mp4')" type="video/mp4" /></video><figcaption>0°</figcaption></figure>
+          <figure><video autoplay muted loop playsinline controls preload="metadata" :poster="asset('angle-30deg-poster.jpg')"><source :src="media('angle-30deg.mp4')" type="video/mp4" /></video><figcaption>30°</figcaption></figure>
+          <figure><video autoplay muted loop playsinline controls preload="metadata" :poster="asset('angle-15deg-poster.jpg')"><source :src="media('angle-15deg.mp4')" type="video/mp4" /></video><figcaption>15°</figcaption></figure>
+          <figure><video autoplay muted loop playsinline controls preload="metadata" :poster="asset('angle-0deg-poster.jpg')"><source :src="media('angle-0deg.mp4')" type="video/mp4" /></video><figcaption>0°</figcaption></figure>
         </div>
       </section>
 
