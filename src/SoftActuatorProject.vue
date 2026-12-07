@@ -78,9 +78,9 @@
         <div class="shell">
           <header class="actuator__header"><div><p class="kicker">Architecture 04</p><h2>Radial Three-Arm Actuator</h2></div><p>Three soft arms extend from a shared center and curl as the structure inflates.</p></header>
           <div class="radial-demos">
-            <figure class="demo"><video controls muted playsinline preload="none" :poster="asset('radial-three-arm-1-poster.jpg')"><source :src="media('radial-three-arm-1.mp4')" type="video/mp4" /></video><figcaption>Top-down actuation · full sequence</figcaption></figure>
-            <figure class="demo"><video controls muted playsinline preload="none" :poster="asset('radial-three-arm-2-poster.jpg')"><source :src="media('radial-three-arm-2.mp4')" type="video/mp4" /></video><figcaption>Top-down actuation · detail</figcaption></figure>
-            <figure class="demo"><video controls muted playsinline preload="none" :poster="asset('radial-three-arm-3-poster.jpg')"><source :src="media('radial-three-arm-3.mp4')" type="video/mp4" /></video><figcaption>Handheld actuation · side view</figcaption></figure>
+            <video aria-label="Top-down actuation, full sequence" controls muted playsinline preload="none" :poster="asset('radial-three-arm-1-poster.jpg')"><source :src="media('radial-three-arm-1.mp4')" type="video/mp4" /></video>
+            <video aria-label="Top-down actuation, detail" controls muted playsinline preload="none" :poster="asset('radial-three-arm-2-poster.jpg')"><source :src="media('radial-three-arm-2.mp4')" type="video/mp4" /></video>
+            <video aria-label="Handheld actuation, side view" controls muted playsinline preload="none" :poster="asset('radial-three-arm-3-poster.jpg')"><source :src="media('radial-three-arm-3.mp4')" type="video/mp4" /></video>
           </div>
         </div>
       </section>
@@ -110,6 +110,6 @@ const media = (filename) => `${import.meta.env.BASE_URL}media/research/soft-actu
 @media(max-width:900px){.shell,.topbar,.actuator--light>.shell{width:min(100% - 2rem,1120px)}.topbar{min-height:68px}.hero,.principle__inner,.control__inner{grid-template-columns:1fr}.hero{padding:5rem 0 4rem}.hero-diagram{height:125px}.principle,.actuator,.control{padding:4rem 0}.actuator__header,.actuator__body{grid-template-columns:1fr}.actuator__body--reverse .demo{order:0}.mechanism{grid-template-columns:1fr}.pressure-arrow{transform:rotate(90deg)}.state{grid-template-columns:4.5rem 1fr}.system-flow{grid-template-columns:1fr}.system-flow article{min-height:auto}.system-flow i{transform:rotate(90deg);text-align:center}.disclosure__inner,.footer{grid-template-columns:1fr}.footer .back-link{grid-column:auto}}
 .hero{padding-bottom:3.5rem;display:block}.hero__copy{max-width:850px}.structure-map{width:min(1600px,calc(100% - 3rem));margin:0 auto 5rem}.structure-map__viewport{overflow-x:auto;border:1px solid rgba(255,255,255,.1);border-radius:1rem;background:#050505}.structure-map img{width:100%;min-width:960px;display:block}.structure-map figcaption{padding:.85rem .25rem 0;color:#8f8994;font-size:.75rem;line-height:1.6}
 @media(max-width:900px){.structure-map{width:calc(100% - 2rem);margin-bottom:3.5rem}.structure-map img{min-width:860px}}
-.radial-demos{margin-top:3rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.radial-demos .demo video{aspect-ratio:9/16;max-height:none;object-fit:cover}
+.radial-demos{margin-top:3rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.radial-demos video{width:100%;aspect-ratio:9/16;display:block;object-fit:cover}
 @media(max-width:700px){.radial-demos{grid-template-columns:1fr;max-width:420px;margin-inline:auto}}
 </style>
