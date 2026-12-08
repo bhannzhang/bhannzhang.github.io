@@ -95,8 +95,12 @@
 
       <section class="control">
         <div class="shell control__inner">
-          <div><p class="kicker">Technical integration</p><h2>One control setup for different actuators</h2><p class="prose">In the electronically controlled tests, a touch sensor sent a signal to an Arduino UNO. The program then switched the valve and air pumps to inflate the connected silicone actuator.</p></div>
-          <div class="system-flow"><article><span>01</span><strong>Touch sensor</strong></article><i>→</i><article><span>02</span><strong>Arduino UNO</strong></article><i>→</i><article><span>03</span><strong>Valve + pumps</strong></article><i>→</i><article><span>04</span><strong>Silicone actuator</strong></article></div>
+          <div><p class="kicker">Technical integration</p><h2>One control setup for different actuators</h2><p class="prose">In the electronically controlled setup, a touch sensor sent input to the Arduino UNO, which switched the electronic valve and air pumps. The schematic, components, and physical wiring are shown below.</p></div>
+          <div class="integration-gallery">
+            <figure class="integration-gallery__diagram"><a :href="asset('arduino-pneumatic-circuit.png')" target="_blank" rel="noopener"><img :src="asset('arduino-pneumatic-circuit.png')" alt="Arduino UNO pneumatic control diagram showing touch input, valve, air pumps, and actuator" loading="lazy" decoding="async" /></a><figcaption>Arduino-controlled pneumatic circuit</figcaption></figure>
+            <figure><a :href="asset('pneumatic-hardware-components.jpg')" target="_blank" rel="noopener"><img :src="asset('pneumatic-hardware-components.jpg')" alt="Electronic valve, air pumps, balloon, PWM switch line, cable ties, and tubing" loading="lazy" decoding="async" /></a><figcaption>Hardware components</figcaption></figure>
+            <figure><a :href="asset('pneumatic-hardware-wiring.jpg')" target="_blank" rel="noopener"><img :src="asset('pneumatic-hardware-wiring.jpg')" alt="Physical wiring of the Arduino board, touch sensor, air pumps, valve, and tubing" loading="lazy" decoding="async" /></a><figcaption>Hardware wiring</figcaption></figure>
+          </div>
         </div>
       </section>
 
@@ -120,4 +124,6 @@ const media = (filename) => `${import.meta.env.BASE_URL}media/research/soft-actu
 .radial-demos{margin-top:3rem;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.radial-demos video{width:100%;aspect-ratio:9/16;display:block;object-fit:cover}
 .angle-demos figure{margin:0}.angle-demos figcaption{padding:.8rem 0 0;color:#c6becb;text-align:center;font-weight:600}
 @media(max-width:700px){.radial-demos{grid-template-columns:1fr;max-width:420px;margin-inline:auto}}
+.control__inner{display:block}.control__inner>div:first-child{max-width:760px}.integration-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin-top:3rem}.integration-gallery figure{min-width:0;margin:0}.integration-gallery__diagram{grid-column:1/-1}.integration-gallery a{display:block;background:#0b0a0e}.integration-gallery img{width:100%;height:auto;display:block}.integration-gallery__diagram img{max-height:700px;object-fit:contain}.integration-gallery figcaption{padding:.7rem 0 0;color:#aaa4af;font-size:.8rem}
+@media(max-width:700px){.integration-gallery{grid-template-columns:1fr}.integration-gallery__diagram{grid-column:auto}}
 </style>
