@@ -93,6 +93,17 @@
         </div>
       </section>
 
+      <section class="simulation shell">
+        <p class="kicker">Simulation exploration</p>
+        <h2>From standalone tests to parametric iteration</h2>
+        <p class="prose">I first tested a soft gripper in SOFA without Rhino, as shown in the video. I then used Rhino and Grasshopper plugins to adjust the geometry and review the resulting motion in SOFA. A separate interface let me inspect displacement under different settings. The adjustable parameters included air-chamber size, wall thickness, actuator length and width, chamber shape, and applied pressure.</p>
+        <div class="simulation-gallery">
+          <figure class="simulation-gallery__wide"><a :href="asset('simulation-rhino-sofa.jpg')" target="_blank" rel="noopener"><img :src="asset('simulation-rhino-sofa.jpg')" alt="Grasshopper parameter graph in Rhino alongside a SOFA soft gripper simulation" loading="lazy" decoding="async" /></a><figcaption>Rhino/Grasshopper-assisted geometry and SOFA test</figcaption></figure>
+          <figure><a :href="asset('simulation-parameters.jpg')" target="_blank" rel="noopener"><img :src="asset('simulation-parameters.jpg')" alt="Soft Pneumatic Designer interface showing design parameters and simulated displacement" loading="lazy" decoding="async" /></a><figcaption>Parameter and displacement interface</figcaption></figure>
+          <figure><video controls muted playsinline preload="none" :poster="asset('standalone-sofa-simulation-poster.jpg')"><source :src="media('standalone-sofa-simulation.mp4')" type="video/mp4" /></video><figcaption>Earlier standalone SOFA test, without Rhino</figcaption></figure>
+        </div>
+      </section>
+
       <section class="control">
         <div class="shell control__inner">
           <div><p class="kicker">Technical integration</p><h2>One control setup for different actuators</h2><p class="prose">In the electronically controlled setup, a touch sensor sent input to the Arduino UNO, which switched the electronic valve and air pumps. The schematic, components, and physical wiring are shown below.</p></div>
@@ -165,4 +176,6 @@ const media = (filename) => `${import.meta.env.BASE_URL}media/research/soft-actu
 @media(max-width:900px){.casting{padding:4rem 0}}
 .concept{padding:6rem 0;border-top:1px solid rgba(255,255,255,.1)}.concept-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:2.5rem}.concept-gallery figure{min-width:0;margin:0}.concept-gallery img{width:100%;aspect-ratio:1;display:block;object-fit:cover;background:#f5f5f7}.concept-gallery figcaption{padding:.7rem 0 0;color:#aaa4af;font-size:.78rem}
 @media(max-width:700px){.concept{padding:4rem 0}.concept-gallery{grid-template-columns:1fr}}
+.simulation{padding:6rem 0;border-top:1px solid rgba(255,255,255,.1)}.simulation>.prose{max-width:800px;margin-top:1.5rem}.simulation-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin-top:3rem}.simulation-gallery figure{min-width:0;margin:0}.simulation-gallery__wide{grid-column:1/-1}.simulation-gallery img,.simulation-gallery video{width:100%;aspect-ratio:4/3;display:block;object-fit:contain;background:#111015}.simulation-gallery__wide img{max-height:680px;aspect-ratio:auto}.simulation-gallery figcaption{padding:.7rem 0 0;color:#aaa4af;font-size:.8rem}
+@media(max-width:700px){.simulation{padding:4rem 0}.simulation-gallery{grid-template-columns:1fr}.simulation-gallery__wide{grid-column:auto}}
 </style>
