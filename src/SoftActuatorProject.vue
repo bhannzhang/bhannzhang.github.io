@@ -134,8 +134,8 @@
         <h2>From sketch to physical prototype</h2>
         <div class="concept-gallery">
           <figure><img :src="asset('robot-form-sketch.jpg')" alt="Front-view sketch of the soft robotic form with two horns and three curved arms" loading="lazy" decoding="async" /><figcaption>Initial form sketch</figcaption></figure>
-          <figure><img :src="asset('robot-physical-prototype.jpg')" alt="Handheld 3D-printed robot housing with translucent silicone actuators" loading="lazy" decoding="async" /><figcaption>Fabricated prototype</figcaption></figure>
           <figure><img :src="asset('robot-concept-render.jpg')" alt="Concept rendering of the soft robotic form in white and silver with lime-green accents" loading="lazy" decoding="async" /><figcaption>Concept rendering</figcaption></figure>
+          <figure><img :src="asset('robot-physical-prototype.jpg')" alt="Handheld 3D-printed robot housing with translucent silicone actuators" loading="lazy" decoding="async" /><figcaption>Fabricated prototype</figcaption></figure>
         </div>
       </section>
 
@@ -163,6 +163,6 @@ const media = (filename) => `${import.meta.env.BASE_URL}media/research/soft-actu
 @media(max-width:700px){.integration-gallery{grid-template-columns:1fr}.integration-gallery__diagram{grid-column:auto}}
 .casting{padding:6rem 0;border-top:1px solid rgba(255,255,255,.1)}.casting__scroll{overflow-x:auto}.casting-process{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:1rem;min-width:1050px;margin:2rem 0 0;padding:0;list-style:none}.casting-process li{position:relative;min-height:112px;padding:.8rem;background:#17151b;border-top:2px solid var(--lime);font-size:.8rem;line-height:1.35;font-weight:600}.casting-process li span{display:block;margin-bottom:1.4rem;color:var(--lime);font:600 .72rem var(--font-mono)}.casting-process li:not(:last-child)::after{content:'→';position:absolute;right:-.8rem;top:46%;color:var(--lime);z-index:1}.casting-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;min-width:900px;margin-top:2.5rem}.casting-gallery figure{min-width:0;margin:0}.casting-gallery img{width:100%;aspect-ratio:4/3;display:block;object-fit:contain;background:#17151b}.casting-gallery figcaption{padding:.7rem 0 0;color:#aaa4af;font-size:.78rem;line-height:1.4}
 @media(max-width:900px){.casting{padding:4rem 0}}
-.concept{padding:6rem 0;border-top:1px solid rgba(255,255,255,.1)}.concept-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:2.5rem}.concept-gallery figure{min-width:0;margin:0}.concept-gallery img{width:100%;aspect-ratio:4/5;display:block;object-fit:contain;background:#f5f5f7}.concept-gallery figcaption{padding:.7rem 0 0;color:#aaa4af;font-size:.78rem}
+.concept{padding:6rem 0;border-top:1px solid rgba(255,255,255,.1)}.concept-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:2.5rem}.concept-gallery figure{min-width:0;margin:0}.concept-gallery img{width:100%;aspect-ratio:1;display:block;object-fit:cover;background:#f5f5f7}.concept-gallery figcaption{padding:.7rem 0 0;color:#aaa4af;font-size:.78rem}
 @media(max-width:700px){.concept{padding:4rem 0}.concept-gallery{grid-template-columns:1fr}}
 </style>
