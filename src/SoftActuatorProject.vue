@@ -97,9 +97,34 @@
         <div class="shell control__inner">
           <div><p class="kicker">Technical integration</p><h2>One control setup for different actuators</h2><p class="prose">In the electronically controlled setup, a touch sensor sent input to the Arduino UNO, which switched the electronic valve and air pumps. The schematic, components, and physical wiring are shown below.</p></div>
           <div class="integration-gallery">
-            <figure class="integration-gallery__diagram"><a :href="asset('arduino-pneumatic-circuit.png')" target="_blank" rel="noopener"><img :src="asset('arduino-pneumatic-circuit.png')" alt="Arduino UNO pneumatic control diagram showing touch input, valve, air pumps, and actuator" loading="lazy" decoding="async" /></a><figcaption>Arduino-controlled pneumatic circuit</figcaption></figure>
-            <figure><a :href="asset('pneumatic-hardware-components.jpg')" target="_blank" rel="noopener"><img :src="asset('pneumatic-hardware-components.jpg')" alt="Electronic valve, air pumps, balloon, PWM switch line, cable ties, and tubing" loading="lazy" decoding="async" /></a><figcaption>Hardware components</figcaption></figure>
-            <figure><a :href="asset('pneumatic-hardware-wiring.jpg')" target="_blank" rel="noopener"><img :src="asset('pneumatic-hardware-wiring.jpg')" alt="Physical wiring of the Arduino board, touch sensor, air pumps, valve, and tubing" loading="lazy" decoding="async" /></a><figcaption>Hardware wiring</figcaption></figure>
+            <figure class="integration-gallery__diagram"><a :href="asset('arduino-pneumatic-circuit.png')" target="_blank" rel="noopener"><img :src="asset('arduino-pneumatic-circuit.png')" alt="Arduino UNO pneumatic control diagram showing touch input, valve, air pumps, and actuator" decoding="async" /></a><figcaption>Arduino-controlled pneumatic circuit</figcaption></figure>
+            <figure><a :href="asset('pneumatic-hardware-components.jpg')" target="_blank" rel="noopener"><img :src="asset('pneumatic-hardware-components.jpg')" alt="Electronic valve, air pumps, balloon, PWM switch line, cable ties, and tubing" decoding="async" /></a><figcaption>Hardware components</figcaption></figure>
+            <figure><a :href="asset('pneumatic-hardware-wiring.jpg')" target="_blank" rel="noopener"><img :src="asset('pneumatic-hardware-wiring.jpg')" alt="Physical wiring of the Arduino board, touch sensor, air pumps, valve, and tubing" decoding="async" /></a><figcaption>Hardware wiring</figcaption></figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="casting shell">
+        <p class="kicker">Silicone casting</p>
+        <h2>From mould design to actuator testing</h2>
+        <div class="casting__scroll">
+          <ol class="casting-process">
+            <li><span>01</span>Design the mould</li>
+            <li><span>02</span>3D print the mould</li>
+            <li><span>03</span>Pour the silicone</li>
+            <li><span>04</span>Cure and set</li>
+            <li><span>05</span>Create air ports</li>
+            <li><span>06</span>Test with a syringe</li>
+            <li><span>07</span>Test with Arduino</li>
+            <li><span>08</span>Record video and photos</li>
+          </ol>
+        </div>
+        <div class="casting__scroll">
+          <div class="casting-gallery">
+            <figure><img :src="asset('casting-mould-design.png')" alt="Three-arm actuator mould design prepared for 3D printing" decoding="async" /><figcaption>Mould design and 3D printing</figcaption></figure>
+            <figure><img :src="asset('casting-silicone-pour.jpg')" alt="Mixed silicone poured into the three-arm mould" decoding="async" /><figcaption>Silicone poured into the mould</figcaption></figure>
+            <figure><img :src="asset('casting-demould.jpg')" alt="Cured silicone actuator being removed from its mould" decoding="async" /><figcaption>Demoulded after at least 24 hours</figcaption></figure>
+            <figure><img :src="asset('casting-finished-actuator.jpg')" alt="Finished three-arm silicone actuator" decoding="async" /><figcaption>Finished silicone actuator</figcaption></figure>
           </div>
         </div>
       </section>
@@ -126,4 +151,6 @@ const media = (filename) => `${import.meta.env.BASE_URL}media/research/soft-actu
 @media(max-width:700px){.radial-demos{grid-template-columns:1fr;max-width:420px;margin-inline:auto}}
 .control__inner{display:block}.control__inner>div:first-child{max-width:760px}.integration-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin-top:3rem}.integration-gallery figure{min-width:0;margin:0}.integration-gallery__diagram{grid-column:1/-1}.integration-gallery a{display:block;background:#0b0a0e}.integration-gallery img{width:100%;height:auto;display:block}.integration-gallery__diagram img{max-height:700px;object-fit:contain}.integration-gallery figcaption{padding:.7rem 0 0;color:#aaa4af;font-size:.8rem}
 @media(max-width:700px){.integration-gallery{grid-template-columns:1fr}.integration-gallery__diagram{grid-column:auto}}
+.casting{padding:6rem 0;border-top:1px solid rgba(255,255,255,.1)}.casting__scroll{overflow-x:auto}.casting-process{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:1rem;min-width:1050px;margin:2rem 0 0;padding:0;list-style:none}.casting-process li{position:relative;min-height:112px;padding:.8rem;background:#17151b;border-top:2px solid var(--lime);font-size:.8rem;line-height:1.35;font-weight:600}.casting-process li span{display:block;margin-bottom:1.4rem;color:var(--lime);font:600 .72rem var(--font-mono)}.casting-process li:not(:last-child)::after{content:'→';position:absolute;right:-.8rem;top:46%;color:var(--lime);z-index:1}.casting-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;min-width:900px;margin-top:2.5rem}.casting-gallery figure{min-width:0;margin:0}.casting-gallery img{width:100%;aspect-ratio:4/3;display:block;object-fit:contain;background:#17151b}.casting-gallery figcaption{padding:.7rem 0 0;color:#aaa4af;font-size:.78rem;line-height:1.4}
+@media(max-width:900px){.casting{padding:4rem 0}}
 </style>
