@@ -306,7 +306,7 @@ export const siteContent = {
         title: "Pneumatic Soft Actuator Prototyping",
         description: "Fabricated and tested five silicone pneumatic actuator structures to explore how cavity geometry and structural constraints shape bending and curling motion.",
         tags: ["Soft Robotics", "Pneumatic Control", "Tangible User Interface"],
-        image: import.meta.env.BASE_URL + 'images/research/soft-actuator/three-actuator-structures.jpg',
+        image: import.meta.env.BASE_URL + 'images/research/soft-actuator/soft-robotics-card.jpg',
         link: import.meta.env.BASE_URL + 'research/soft-actuator/',
       },
       {
