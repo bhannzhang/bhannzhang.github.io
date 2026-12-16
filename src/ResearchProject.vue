@@ -86,12 +86,18 @@
           <figure><img :src="asset('scenario-crossing.png')" alt="Crossing scenario with an autonomous delivery vehicle approaching a pedestrian crossing" /></figure>
           <figure><img :src="asset('scenario-head-on.png')" alt="Head-on scenario with an autonomous delivery vehicle approaching a pedestrian on the same street" /></figure>
         </div>
-        <figure class="evidence-figure experiment-layout">
-          <img :src="asset('experimental-setup-en.png')" width="1346" height="1169" loading="lazy" decoding="async" alt="Experimental setup showing the autonomous vehicle controller's view, participant's pedestrian view, optional third-party vehicle control, surround projection screen, and recorded data" />
-        </figure>
         <div class="evidence-gallery evidence-gallery--stimuli" aria-label="Examples of projected verbal communication stimuli">
           <figure><img :src="asset('stimulus-crosswalk-polite-cn.png')" alt="Crosswalk polite-strategy stimulus in Chinese projected in front of the vehicle" /></figure>
           <figure><img :src="asset('stimulus-street-dominant-de.png')" alt="Street dominant-strategy stimulus in German projected behind the vehicle" /></figure>
+        </div>
+        <div class="experiment-layout">
+          <figure><img :src="asset('experimental-setup-en.png')" width="1346" height="1169" loading="lazy" decoding="async" alt="Study setup diagram showing the vehicle controller's view, the pedestrian's surround-projection view, an optional third-party vehicle, and available data" /></figure>
+          <div class="experiment-layout__copy">
+            <p class="mini-label">Study setup</p>
+            <h3>Two viewpoints, separate control roles</h3>
+            <p>The diagram shows the vehicle controller’s view alongside the pedestrian participant’s view on a surround projection screen. The lead experimenter could operate the vehicle, or a participant could take that role. A third-party car could be added if needed.</p>
+            <p>It also distinguishes directly available data, such as vehicle speed, acceleration, and eye movements, from the indirectly derived distance between the vehicle and pedestrian. Heart rate and electrodermal activity could be read if the pedestrian wore sensors.</p>
+          </div>
         </div>
       </div></section>
 
@@ -259,7 +265,11 @@ figure img { width: 100%; display: block; }
 .evidence-figure { grid-column: 1 / -1; }
 .evidence-figure img { border: 1px solid var(--research-line); background: var(--research-surface); object-fit: cover; }
 .evidence-figure--wide img { max-height: 680px; object-position: center; }
-.experiment-layout img { background: #fff; object-fit: contain; }
+.experiment-layout { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: clamp(1.5rem, 4vw, 4rem); align-items: center; }
+.experiment-layout img { border: 1px solid var(--research-line); background: #fff; }
+.experiment-layout__copy h3 { margin: .65rem 0 1.25rem; }
+.experiment-layout__copy p:not(.mini-label) { color: var(--research-muted); font-size: .8rem; line-height: 1.7; }
+.experiment-layout__copy p + p { margin-top: 1rem; }
 .evidence-gallery { grid-column: 1 / -1; display: grid; gap: .75rem; }
 .evidence-gallery figure { min-width: 0; }
 .evidence-gallery img { height: 100%; border: 1px solid var(--research-line); background: var(--research-surface); object-fit: cover; }
@@ -403,6 +413,7 @@ figure img { width: 100%; display: block; }
   .data-results { grid-template-columns: 1fr; }
   .data-results article > p { min-height: 0; }
   .insight-intro { grid-template-columns: 1fr; gap: .6rem; }
+  .experiment-layout { grid-template-columns: 1fr; }
   .publications .text-link { grid-column: 1; }
   .procedure-flow { grid-template-columns: 1fr; }
   .procedure-step { min-height: 0; }
