@@ -86,6 +86,9 @@
           <figure><img :src="asset('scenario-crossing.png')" alt="Crossing scenario with an autonomous delivery vehicle approaching a pedestrian crossing" /></figure>
           <figure><img :src="asset('scenario-head-on.png')" alt="Head-on scenario with an autonomous delivery vehicle approaching a pedestrian on the same street" /></figure>
         </div>
+        <figure class="evidence-figure experiment-layout">
+          <img :src="asset('experimental-setup-en.png')" width="1346" height="1169" loading="lazy" decoding="async" alt="Experimental setup showing the autonomous vehicle controller's view, participant's pedestrian view, optional third-party vehicle control, surround projection screen, and recorded data" />
+        </figure>
         <div class="evidence-gallery evidence-gallery--stimuli" aria-label="Examples of projected verbal communication stimuli">
           <figure><img :src="asset('stimulus-crosswalk-polite-cn.png')" alt="Crosswalk polite-strategy stimulus in Chinese projected in front of the vehicle" /></figure>
           <figure><img :src="asset('stimulus-street-dominant-de.png')" alt="Street dominant-strategy stimulus in German projected behind the vehicle" /></figure>
@@ -256,6 +259,7 @@ figure img { width: 100%; display: block; }
 .evidence-figure { grid-column: 1 / -1; }
 .evidence-figure img { border: 1px solid var(--research-line); background: var(--research-surface); object-fit: cover; }
 .evidence-figure--wide img { max-height: 680px; object-position: center; }
+.experiment-layout img { background: #fff; object-fit: contain; }
 .evidence-gallery { grid-column: 1 / -1; display: grid; gap: .75rem; }
 .evidence-gallery figure { min-width: 0; }
 .evidence-gallery img { height: 100%; border: 1px solid var(--research-line); background: var(--research-surface); object-fit: cover; }
