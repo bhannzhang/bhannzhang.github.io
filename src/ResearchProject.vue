@@ -43,7 +43,7 @@
         <div class="evidence-gallery evidence-gallery--wizard" aria-label="Wizard-of-Oz prototype and field exploration photographs">
           <figure><img :src="asset('wizard-of-oz-field.jpg')" alt="Small delivery-vehicle model and pedestrian figure on a model street used for early Wizard-of-Oz exploration" /></figure>
           <figure><img :src="asset('wizard-of-oz-prototype.png')" alt="Cardboard Wizard-of-Oz delivery vehicle prototype shown from the rear and front" /></figure>
-          <figure><img :src="asset('wizard-of-oz-campus-test.png')" alt="Covered Wizard-of-Oz delivery vehicle tested with pedestrians and a cyclist on a campus road" /></figure>
+          <figure><img :src="asset('wizard-of-oz-campus-test.jpg')" alt="Cardboard Wizard-of-Oz delivery vehicle on a campus road with pedestrians and cyclists nearby" /></figure>
         </div>
         <dl class="method-ledger">
           <div><dt>Research purpose</dt><dd>Explore how a delivery vehicle could request, yield, or negotiate movement around pedestrians.</dd></div>
