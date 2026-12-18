@@ -121,12 +121,12 @@
         <div class="section-body prose study-context">
           <p>The formal record reports a Chinese sample of 56 participants and a German sample of 34 participants. These 90 participants belong to this study only; they are not combined with the earlier exploration or the later thesis evaluation.</p>
         </div>
-        <div class="study-design" role="img" aria-label="Study design: three strategies and two scenarios shown to Chinese and German samples, measuring compliance, acceptance, and trust">
+        <div class="study-design" role="img" aria-label="Study design: three strategies and two scenarios shown to Chinese and German samples, measuring compliance, acceptance, fear of robots, trust, intensity and valence ratings, and power distribution">
           <div class="study-design__inputs"><p class="mini-label">Experimental factors</p><strong>3 strategies</strong><span>Polite · Neutral · Dominant</span><strong>2 scenarios</strong><span>Crosswalk · Street</span></div>
           <div class="study-design__arrow" aria-hidden="true">→</div>
           <div class="study-design__samples"><p class="mini-label">Online video samples</p><div><strong>N=56</strong><span>China</span></div><div><strong>N=34</strong><span>Germany</span></div></div>
           <div class="study-design__arrow" aria-hidden="true">→</div>
-          <div class="study-design__outcomes"><p class="mini-label">Reported measures</p><span>Compliance</span><span>Acceptance</span><span>Trust</span></div>
+          <div class="study-design__outcomes"><p class="mini-label">Reported measures</p><span>Compliance</span><span>Acceptance</span><span>Fear of robots</span><span>Trust</span><span>Intensity and valence ratings</span><span>Power distribution</span></div>
         </div>
         <section class="published-findings" aria-labelledby="published-findings-title">
           <div><p class="mini-label">Published findings</p><h3 id="published-findings-title">What the formal record supports</h3></div>
